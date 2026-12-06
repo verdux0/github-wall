@@ -1,0 +1,83 @@
+name: 'GitHub Wall'
+description: 'Muro de comentarios para tu perfil de GitHub: issues aprobados dibujados como SVG. Sin servidor ni base de datos.'
+author: 'verdux0'
+branding:
+  icon: 'message-square'
+  color: 'blue'
+inputs:
+  token:
+    description: 'Token con permisos contents:write e issues:read (issues:write para crear las etiquetas).'
+    default: ${{ github.token }}
+  max:
+    description: 'Comentarios máximos que se dibujan (1-10).'
+    default: '5'
+  theme:
+    description: 'Tema: default, light, dark, dracula, nord, github.'
+    default: 'default'
+  template:
+    description: 'Plantilla: list, cards, bubbles, compact.'
+    default: 'list'
+  bg_color:
+    description: 'Color de fondo, hex sin #. Pisa el del tema.'
+    default: ''
+  text_color:
+    description: 'Color del texto, hex sin #.'
+    default: ''
+  accent:
+    description: 'Color de acento (nombres y título), hex sin #.'
+    default: ''
+  border_color:
+    description: 'Color del borde, hex sin #.'
+    default: ''
+  width:
+    description: 'Ancho del SVG en px (300-800).'
+    default: '495'
+  hide_border:
+    description: 'Oculta el borde exterior.'
+    default: 'false'
+  hide_avatars:
+    description: 'Oculta los avatares (la plantilla compact siempre los muestra).'
+    default: 'false'
+  hide_title:
+    description: 'Oculta el título y el contador.'
+    default: 'false'
+  title:
+    description: 'Título de la tarjeta. Por defecto "Muro de {usuario}".'
+    default: ''
+  lang:
+    description: 'Idioma de textos fijos y fechas: es, en.'
+    default: 'es'
+  sort:
+    description: 'Orden: recent (más nuevos primero) o top (más 👍 primero). Los destacados siempre van arriba.'
+    default: 'recent'
+  max_chars:
+    description: 'Caracteres máximos por comentario.'
+    default: '280'
+  output:
+    description: 'Ruta del SVG dentro del repo.'
+    default: 'muro.svg'
+  commit:
+    description: 'Hace commit del SVG si ha cambiado.'
+    default: 'true'
+  commit_message:
+    description: 'Mensaje del commit. Por defecto "chore(muro): actualizar {output}".'
+    default: ''
+  label_wall:
+    description: 'Etiqueta que marca un issue como comentario del muro.'
+    default: 'muro'
+  label_show:
+    description: 'Etiqueta de aprobación: solo estos se muestran.'
+    default: 'aprobado'
+  label_pin:
+    description: 'Etiqueta para fijar un comentario arriba.'
+    default: 'destacado'
+outputs:
+  path:
+    description: 'Ruta del SVG generado.'
+  count:
+    description: 'Número de comentarios dibujados.'
+  changed:
+    description: '"true" si se hizo commit de un SVG nuevo.'
+runs:
+  using: 'node24'
+  main: 'dist/index.js'

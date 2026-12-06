@@ -1,0 +1,32 @@
+name: Muro
+on:
+  issues:
+    types: [opened, edited, labeled, unlabeled, closed, reopened, deleted]
+  push:
+    branches: [main]
+    paths: [.github/workflows/muro.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: muro
+  cancel-in-progress: false
+jobs:
+  muro:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Muro claro
+        uses: verdux0/github-wall@v1
+        with:
+          theme: light
+          template: list
+          max: 5
+          output: muro-light.svg
+      - name: Muro oscuro
+        uses: verdux0/github-wall@v1
+        with:
+          theme: dark
+          template: list
+          max: 5
+          output: muro-dark.svg

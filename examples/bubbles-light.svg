@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="562" viewBox="0 0 495 562" role="img" aria-label="Muro de verdux0">
+<title>Muro de verdux0</title>
+<style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #0969da; }
+    .count { font-size: 12px; fill: #656d76; }
+    .name { font-size: 14px; font-weight: 600; fill: #0969da; }
+    .org { font-size: 12px; fill: #656d76; }
+    .date { font-size: 12px; fill: #656d76; }
+    .headline { font-size: 14px; font-weight: 600; fill: #1f2328; }
+    .body { font-size: 13px; fill: #1f2328; }
+    .empty { font-size: 14px; fill: #656d76; }
+    .initial { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+<defs><clipPath id="av0"><circle cx="40" cy="144" r="16"/></clipPath><clipPath id="av1"><circle cx="455" cy="252" r="16"/></clipPath><clipPath id="av2"><circle cx="40" cy="324" r="16"/></clipPath><clipPath id="av3"><circle cx="455" cy="450" r="16"/></clipPath><clipPath id="av4"><circle cx="40" cy="522" r="16"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="494" height="561" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text class="title" x="24" y="42">Muro de verdux0</text><text class="count" x="471" y="42" text-anchor="end">5 comentarios</text>
+<text class="org" x="68" y="78" text-anchor="start">@octocat · 1 dic 2026</text>
+<rect x="66" y="86" width="347.27999999999986" height="74" rx="14" fill="#0969da" fill-opacity="0.14" stroke="#0969da" stroke-opacity="0.35"/>
+<text class="body"><tspan x="78" y="108">Gran trabajo con circuitek: Me encantan tus</tspan><tspan x="78" dy="18">proyectos, sobre todo cómo documentas cada repo.</tspan><tspan x="78" dy="18">¡Sigue así! 🚀</tspan></text>
+<image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZTc2ZjUxIi8+PGNpcmNsZSBjeD0iNDAiIGN5PSIzMiIgcj0iMTQiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIvPjxyZWN0IHg9IjE2IiB5PSI1MiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiByeD0iMTUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIvPjwvc3ZnPg==" x="24" y="128" width="32" height="32" clip-path="url(#av0)" preserveAspectRatio="xMidYMid slice"/><circle cx="40" cy="144" r="15.5" fill="none" stroke="#d0d7de"/>
+<text class="org" x="427" y="186" text-anchor="end">@acme-hr · en nombre de AcmeCorp · 28 nov 2026</text>
+<rect x="79.90000000000015" y="194" width="349.09999999999985" height="74" rx="14" fill="#0969da" fill-opacity="0.14" stroke="#0969da" stroke-opacity="0.35"/>
+<text class="body"><tspan x="91.90000000000015" y="216">Buen compañero: Trabajamos juntos en un proyecto</tspan><tspan x="91.90000000000015" dy="18">y siempre entregó a tiempo, con código limpio y</tspan><tspan x="91.90000000000015" dy="18">tests. Lo recomendamos sin dudas.</tspan></text>
+<image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjMmE5ZDhmIi8+PGNpcmNsZSBjeD0iNDAiIGN5PSIzMiIgcj0iMTQiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIvPjxyZWN0IHg9IjE2IiB5PSI1MiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiByeD0iMTUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIvPjwvc3ZnPg==" x="439" y="236" width="32" height="32" clip-path="url(#av1)" preserveAspectRatio="xMidYMid slice"/><circle cx="455" cy="252" r="15.5" fill="none" stroke="#d0d7de"/>
+<text class="org" x="68" y="294" text-anchor="start">@dev-maria · 20 nov 2026</text>
+<rect x="66" y="302" width="337.65999999999997" height="38" rx="14" fill="#0969da" fill-opacity="0.14" stroke="#0969da" stroke-opacity="0.35"/>
+<text class="body"><tspan x="78" y="324">Gracias por ayudarme con el deploy de Laravel 🙌</tspan></text>
+<image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZTljNDZhIi8+PGNpcmNsZSBjeD0iNDAiIGN5PSIzMiIgcj0iMTQiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIvPjxyZWN0IHg9IjE2IiB5PSI1MiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiByeD0iMTUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIvPjwvc3ZnPg==" x="24" y="308" width="32" height="32" clip-path="url(#av2)" preserveAspectRatio="xMidYMid slice"/><circle cx="40" cy="324" r="15.5" fill="none" stroke="#d0d7de"/>
+<text class="org" x="427" y="366" text-anchor="end">@un-usuario-con-un-nombre-muy-largo · 15 nov 2026</text>
+<rect x="72.60000000000002" y="374" width="356.4" height="92" rx="14" fill="#0969da" fill-opacity="0.14" stroke="#0969da" stroke-opacity="0.35"/>
+<text class="body"><tspan x="84.60000000000002" y="396">Un título bastante largo para comprobar que se</tspan><tspan x="84.60000000000002" dy="18">recorta bien sin salirse de la t…: Lorem ipsum dolor</tspan><tspan x="84.60000000000002" dy="18">sit amet, consectetur adipiscing elit. Sed do eiusmod</tspan><tspan x="84.60000000000002" dy="18">tempor incididunt ut labore et dolore magna aliqua. …</tspan></text>
+<image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjOGU3ZGJlIi8+PGNpcmNsZSBjeD0iNDAiIGN5PSIzMiIgcj0iMTQiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIvPjxyZWN0IHg9IjE2IiB5PSI1MiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiByeD0iMTUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIvPjwvc3ZnPg==" x="439" y="434" width="32" height="32" clip-path="url(#av3)" preserveAspectRatio="xMidYMid slice"/><circle cx="455" cy="450" r="15.5" fill="none" stroke="#d0d7de"/>
+<text class="org" x="68" y="492" text-anchor="start">@tester · 10 nov 2026</text>
+<rect x="66" y="500" width="356.4" height="38" rx="14" fill="#0969da" fill-opacity="0.14" stroke="#0969da" stroke-opacity="0.35"/>
+<text class="body"><tspan x="78" y="522">alert(1): Ataque &amp; prueba negrita &quot;comillas&quot; &apos;simples&apos;</tspan></text>
+<image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjNDU3YjlkIi8+PGNpcmNsZSBjeD0iNDAiIGN5PSIzMiIgcj0iMTQiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIvPjxyZWN0IHg9IjE2IiB5PSI1MiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiByeD0iMTUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIvPjwvc3ZnPg==" x="24" y="506" width="32" height="32" clip-path="url(#av4)" preserveAspectRatio="xMidYMid slice"/><circle cx="40" cy="522" r="15.5" fill="none" stroke="#d0d7de"/>
+</svg>
