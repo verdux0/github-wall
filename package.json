@@ -1,0 +1,29 @@
+{
+  "name": "github-wall",
+  "version": "1.0.0",
+  "description": "Muro de comentarios para tu perfil de GitHub, 100% con issues y GitHub Actions",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --platform=node --target=node20 --format=cjs --outfile=dist/index.js --legal-comments=none",
+    "typecheck": "tsc -p .",
+    "test": "vitest run",
+    "examples": "esbuild scripts/examples.ts --bundle --platform=node --format=esm --outfile=.tmp/examples.mjs --log-level=warning && node .tmp/examples.mjs",
+    "all": "npm run typecheck && npm test && npm run build && npm run examples"
+  },
+  "author": "verdux0",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.11.1",
+    "@actions/github": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "fast-xml-parser": "^5.12.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

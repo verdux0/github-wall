@@ -1,0 +1,26 @@
+name: 💬 Comentario para el muro
+description: Deja un comentario público en el muro de mi perfil.
+title: "💬 Comentario para el muro"
+labels: ["muro"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por pasarte! Tu comentario se mostrará en el muro de mi perfil **cuando lo apruebe**, firmado con tu cuenta de GitHub.
+        Puedes cambiar el título de arriba por un titular corto (por ejemplo, "Gran compañero de equipo").
+  - type: textarea
+    id: mensaje
+    attributes:
+      label: Tu mensaje
+      description: Se mostrarán unos 280 caracteres como máximo; el resto se recorta.
+      placeholder: Me gustan tus proyectos porque...
+    validations:
+      required: true
+  - type: input
+    id: organizacion
+    attributes:
+      label: Firmo en nombre de (organización)
+      description: Opcional. Si escribes en nombre de una empresa u organización, pon su nombre.
+      placeholder: AcmeCorp
+    validations:
+      required: false
