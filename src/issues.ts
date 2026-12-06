@@ -41,9 +41,16 @@ export function parseFormBody(body: string): Map<string, string> {
     const nl = part.indexOf('\n');
     const heading = (nl === -1 ? part : part.slice(0, nl)).trim().toLowerCase();
     const content = nl === -1 ? '' : part.slice(nl + 1).trim();
-    sections.set(heading, NO_RESPONSE.test(content) ? '' : content);
+    sections.set(heading, NO_RESPONSE.test(content.split('\n')[0]!.trim()) ? '' : content);
   }
   return sections;
+}
+
+/** The organisation field is one line: ignore anything appended below it (signatures, separators). */
+function firstLine(content: string): string | null {
+  const line = content.split('\n').map((l) => l.trim()).find((l) => l !== '') ?? '';
+  if (!line || NO_RESPONSE.test(line) || /^-{3,}$/.test(line)) return null;
+  return line.replace(/^@/, '').trim() || null;
 }
 
 /** Pull the message and the optional organisation out of an issue body. */
@@ -53,7 +60,7 @@ export function extractFields(body: string): { message: string; org: string | nu
   let message = '';
   let org: string | null = null;
   for (const [heading, content] of sections) {
-    if (/organi[sz]a|en nombre|on behalf/.test(heading)) org = content.replace(/^@/, '').trim() || null;
+    if (/organi[sz]a|en nombre|on behalf/.test(heading)) org = firstLine(content);
     else if (!message) message = content;
   }
   return { message, org };

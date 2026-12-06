@@ -24347,9 +24347,14 @@ function parseFormBody(body) {
     const nl = part.indexOf("\n");
     const heading = (nl === -1 ? part : part.slice(0, nl)).trim().toLowerCase();
     const content = nl === -1 ? "" : part.slice(nl + 1).trim();
-    sections.set(heading, NO_RESPONSE.test(content) ? "" : content);
+    sections.set(heading, NO_RESPONSE.test(content.split("\n")[0].trim()) ? "" : content);
   }
   return sections;
+}
+function firstLine(content) {
+  const line = content.split("\n").map((l) => l.trim()).find((l) => l !== "") ?? "";
+  if (!line || NO_RESPONSE.test(line) || /^-{3,}$/.test(line)) return null;
+  return line.replace(/^@/, "").trim() || null;
 }
 function extractFields(body) {
   const sections = parseFormBody(body);
@@ -24357,7 +24362,7 @@ function extractFields(body) {
   let message = "";
   let org = null;
   for (const [heading, content] of sections) {
-    if (/organi[sz]a|en nombre|on behalf/.test(heading)) org = content.replace(/^@/, "").trim() || null;
+    if (/organi[sz]a|en nombre|on behalf/.test(heading)) org = firstLine(content);
     else if (!message) message = content;
   }
   return { message, org };
